@@ -21,7 +21,7 @@
 - [OpenMachine](https://openmachine.app/): .md
 - [OpenWhispr](https://openwhispr.com/): .md, .sqlite
 - [outl](https://outl.app/): .md
-- [Plaintask](https://github.com/airshiplabs/plaintask): .md, mcp
+- [Plaintask](https://plaintask.app/): .md, mcp
 - [Pompom](https://withpompom.com/): .md, .yaml, git
 - [Relay](https://relay.md/): .md
 - [renCal](https://rencal.org/): .ics
